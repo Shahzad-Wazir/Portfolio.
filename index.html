@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shahzad Portfolio</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- Font Awesome Latest -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- Google Fonts: Roboto -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Style Switcher Skins -->
+    <link rel="stylesheet" href="css/skins/color-1.css" class="alternate-style" title="color-1" disabled>
+    <link rel="stylesheet" href="css/skins/color-2.css" class="alternate-style" title="color-2" disabled>
+    <link rel="stylesheet" href="css/skins/color-3.css" class="alternate-style" title="color-3" disabled>
+    <link rel="stylesheet" href="css/skins/color-4.css" class="alternate-style" title="color-4" disabled>
+    <link rel="stylesheet" href="css/skins/color-5.css" class="alternate-style" title="color-5" disabled>
+    <link rel="stylesheet" href="css/skins/color-6.css" class="alternate-style" title="color-6" disabled>
+    <link rel="stylesheet" href="css/skins/color-7.css" class="alternate-style" title="color-7" disabled>
+    <link rel="stylesheet" href="css/skins/color-8.css" class="alternate-style" title="color-8" disabled>
+    <link rel="stylesheet" href="css/style-switcher.css">
+
+    <!-- GSAP for particles animation -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+</head>
+<body>
+    <!-- Hamburger Menu -->
+    <div class="hamburger-menu">
+        <i class="fas fa-bars"></i>
+    </div>
+
+    <!-- Sidebar Navigation -->
+    <nav class="sidebar">
+        <div class="logo">
+            <h1>Portfolio</h1>
+        </div>
+        <ul>
+            <li><a href="#hero" class="nav-link"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="#about" class="nav-link"><i class="fas fa-user"></i> About</a></li>
+            <li><a href="#skills" class="nav-link"><i class="fas fa-tools"></i> Skills</a></li>
+            <li><a href="#services" class="nav-link"><i class="fas fa-briefcase"></i> Services</a></li>
+            <li><a href="#projects" class="nav-link"><i class="fas fa-project-diagram"></i> Projects</a></li>
+            <li><a href="#education" class="nav-link"><i class="fas fa-graduation-cap"></i> Education</a></li>
+            <li><a href="#contact" class="nav-link"><i class="fas fa-envelope"></i> Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Hello, my name is <span>Shahzad Wazir</span></h1>
+                    <h2>I am a B.Tech CSE Student</h2>
+                    <p>Aspiring Software Developer focused on building responsive, scalable, and user-centric web applications. Passionate about turning ideas into clean, efficient digital solutions.</p>
+                    <div class="button-group">
+                        <!-- <button class="hire-btn" onclick="scrollToSection('#contact')">Contact me</button> -->
+                        <a href="cv/Shahzad's Resume.pdf" download class="download-btn">Download CV</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="photo-container">
+                        <img src="image/hero.jpg" alt="Shahzad Wazir" class="profile-pic">
+                        <div class="particles"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about">
+            <h2>About Me</h2>
+            <p>I’m a 20-year-old software engineer with a strong interest in artificial intelligence, machine learning, deep learning, and large language models. My learning journey is driven by hands-on experience, where I enjoy building real-world projects through hackathons as well as exploring concepts through engaging university courses. I approach problems with curiosity and clarity, value collaboration, and focus on creating meaningful solutions—always bringing a positive mindset to everything I build.</p>
+        </section>
+
+        <!-- Skills Section with Circular Progress + Certifications -->
+        <section id="skills">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <div class="skill-circle" data-percent="100">
+                        <span>C++</span>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-circle" data-percent="100">
+                        <span>Python</span>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-circle" data-percent="100">
+                        <span>Java</span>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-circle" data-percent="100">
+                        <span>JavaScript</span>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-circle" data-percent="100">
+                        <span>HTML & CSS</span>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-circle" data-percent="100">
+                        <span>React.js</span>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-circle" data-percent="100">
+                        <span>Git & GitHub</span>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-circle" data-percent="100">
+                        <span>Data Structures</span>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-circle" data-percent="100">
+                        <span>Algorithms</span>
+                    </div>
+                </div>
+            </div>
+
+            <h3 class="sub-heading">Certifications</h3>
+            <div class="cert-grid">
+                <div class="cert-item" data-cert-url="image/AI-for-Entrepreneurship.jpg">
+                    <img src="image/AI-for-Entrepreneurship.jpg" alt="AI for Entrepreneurship" class="cert-thumb">
+                    <p>AI for Entrepreneurship</p>
+                </div>
+                <div class="cert-item" data-cert-url="image/certificate_page-0001.jpg">
+                    <img src="image/certificate_page-0001.jpg" alt="Python Certificate" class="cert-thumb">
+                    <p>Python Certificate</p>
+                </div>
+                <div class="cert-item" data-cert-url="image/Java NPTEL certificate.png">
+                    <img src="image/Java NPTEL certificate.png" alt="Programming in Java Certificate" class="cert-thumb">
+                    <p>Programming in Java Certificate</p>
+                </div>
+                <!-- Add more certificates here if you have -->
+            </div>
+
+            <!-- Certificate Popup -->
+            <div id="cert-popup" class="cert-popup">
+                <span id="close-popup">×</span>
+                <img id="cert-image" src="" alt="Certificate">
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services">
+            <h2>Services</h2>
+            <div class="services-list">
+                <div class="service-item">
+                    <div class="service-item-inner">
+                        <div class="icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <h4>Web Development</h4>
+                        <p>I create responsive and user-friendly websites using HTML, CSS, JavaScript, and React.js. From portfolios to dynamic web apps, I focus on clean design and smooth functionality.</p>
+                    </div>
+                </div>
+                <div class="service-item">
+                    <div class="service-item-inner">
+                        <div class="icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h4>Python Programming</h4>
+                        <p>I offer Python programming services, including scripting, automation, and small-scale applications. I can help with coding assignments and problem-solving.</p>
+                    </div>
+                </div>
+                <div class="service-item">
+                    <div class="service-item-inner">
+                        <div class="icon">
+                            <i class="fas fa-project-diagram"></i>
+                        </div>
+                        <h4>Project Assistance</h4>
+                        <p>I assist with technical projects, including web apps, games, and algorithms. I can help with planning, coding, and debugging to bring your ideas to life.</p>
+                    </div>
+                </div>
+                <div class="service-item">
+                    <div class="service-item-inner">
+                        <div class="icon">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <h4>Competitive Programming</h4>
+                        <p>I provide guidance in competitive programming, helping with problem-solving, data structures, and algorithms in C, Java and Python.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects">
+            <h2>Projects</h2>
+            <div class="project">
+                <h3>Weather Report</h3>
+                <img src="image/Weather.png" alt="Weather Report Screenshot" class="project-screenshot">
+                <p>Built a responsive web application to fetch and display real-time weather data for any city using a public Weather API.
+
+Implemented API integration and JSON data handling to retrieve and process live weather information.
+
+Displayed key weather metrics including temperature, humidity, and weather conditions in a user-friendly interface.
+
+Enabled dynamic UI updates using JavaScript, ensuring real-time data reflection without page reloads..</p>
+                <div class="project-links">
+                    <a href="https://github.com/Shahzad-Wazir/WeatherCheck" class="project-link">View on GitHub</a>
+                    <a href="https://shahzad-wazir.github.io/WeatherCheck/" class="project-link live-demo">Live Demo</a>
+                </div>
+            </div>
+            <div class="project">
+                <h3>My Grid App</h3>
+                <img src="image/grid.png" alt="My Grid App Screenshot" class="project-screenshot">
+                <p>Developed an interactive React-based grid application with 9 clickable blocks that tracks and visualizes
+user click history. Upon clicking the final block, the app highlights the sequence of previously clicked
+blocks using dynamic color transitions, showcasing effective state management and interactive UI logic
+in React.</p>
+                <div class="project-links">
+                    <a href="https://github.com/Shahzad-Wazir/my-grid-app" class="project-link">View on GitHub</a>
+                    <a href="https://my-grid-app-8std.vercel.app/" class="project-link live-demo">Live Demo</a>
+                </div>
+            </div>
+            <div class="project">
+                <h3>Cryptography Demo</h3>
+                <img src="image/Cryptography.png" alt="Cryptography Demo Screenshot" class="project-screenshot">
+                <p>Developed a secure Cryptography application for encrypting and decrypting text and files using multiple
+algorithms such as AES, RSA, and Caesar Cipher, demonstrating strong understanding of symmetric
+and asymmetric encryption concepts.</p>
+                <div class="project-links">
+                    <a href="https://github.com/Shahzad-Wazir/Cryptography_Demo" class="project-link">View on GitHub</a>
+                    <a href="https://github.com/Shahzad-Wazir/Cryptography_Demo" class="project-link live-demo">Live Demo</a>
+                </div>
+            </div>
+            <div class="project">
+                <h3>Advanced To-do List</h3>
+                <img src="image/to-do.png" alt="To-do List Screenshot" class="project-screenshot">
+                <p>Developed an advanced to-do list application that enables users to add, edit, delete, and mark tasks as complete with real-time UI updates. The application supports task persistence using local storage, ensuring data is retained across sessions, and features a responsive, user-friendly interface for efficient task management.</p>
+                <div class="project-links">
+                    <a href="https://github.com/Shahzad-Wazir/to-doo" class="project-link">View on GitHub</a>
+                    <a href="https://shahzad-wazir.github.io/to-doo/" class="project-link live-demo">Live Demo</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education">
+            <h2>Education</h2>
+            <div class="edu-item">
+                <h3>B.Tech in Computer Science & Engineering</h3>
+                <p>RCC Institute of Information Technology</p>
+                <p>2023 - 2027</p>
+                <p>SGPA: 7.96(5th sem)</p>
+            </div>
+            <div class="edu-item">
+                <h3>Class XII (CBSE)</h3>
+                <p>L. A. Garden High School</p>
+                <p>Year: 2023</p>
+                <p>Percentage: 78.2%</p>
+            </div>
+            <div class="edu-item">
+                <h3>Class X (CBSE)</h3>
+                <p>Gobind Ram Kataruka School</p>
+                <p>Year: 2021</p>
+                <p>Percentage: 70.6%</p>
+            </div>
+            <div class="edu-item">
+                <h3>JEE Mains</h3>
+                <p>Year: 2023</p>
+                <p>Percentile: 88%ile</p>
+                <p>AIR: 132182</p>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>Phone No: +91 7667831468</p>
+            <p>Email: <a href="mailto:shahzadwazir0123@gmail.com">shahzadwazir0123@gmail.com</a></p>
+            <p>LinkedIn: <a href="https://www.linkedin.com/in/shahzad-wazir-553a43344/">linkedin.com/in/shahzad-wazir-553a43344</a></p>
+            <p>GitHub: <a href="https://github.com/Shahzad-Wazir">github.com/Shahzad-Wazir</a></p>
+            <!-- <h3 class="sub-heading">Send a Message</h3> -->
+            <!-- <form id="contact-form" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form> -->
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 Shahzad Wazir.</p>
+        <div class="social-links">
+            <a href="https://www.linkedin.com/in/shahzad-wazir-553a43344/" class="social-link" target="_blank"><i class="fab fa-linkedin"></i></a>
+            <a href="https://github.com/Shahzad-Wazir" class="social-link" target="_blank"><i class="fab fa-github"></i></a>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" title="Back to Top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Style Switcher -->
+    <div class="style-switcher">
+        <div class="style-switcher-toggler s-icon">
+            <i class="fas fa-cog fa-spin"></i>
+        </div>
+        <div class="day-night s-icon">
+            <i class="fas fa-moon"></i>
+        </div>
+        <h4>Theme Colors</h4>
+        <div class="colors">
+            <span class="color-1" onclick="setActiveStyle('color-1')"></span>
+            <span class="color-2" onclick="setActiveStyle('color-2')"></span>
+            <span class="color-3" onclick="setActiveStyle('color-3')"></span>
+            <span class="color-4" onclick="setActiveStyle('color-4')"></span>
+            <span class="color-5" onclick="setActiveStyle('color-5')"></span>
+            <span class="color-6" onclick="setActiveStyle('color-6')"></span>
+            <span class="color-7" onclick="setActiveStyle('color-7')"></span>
+            <span class="color-8" onclick="setActiveStyle('color-8')"></span>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+    <script src="js/style-switcher.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+</body>
+</html>
